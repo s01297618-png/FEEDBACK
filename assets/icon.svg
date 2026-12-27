@@ -1,1 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192"><rect width="192" height="192" rx="38" fill="#164453"/><path d="M25 104C43 52 102 36 141 76l30 3-24 13c-10 30-44 42-72 39l-19 25 2-29-28 8 15-24Z" fill="#8bdae0"/><circle cx="135" cy="80" r="4" fill="#143c4a"/><path d="M85 76 76 47l32 21M87 120l16 20 17-26" fill="#8bdae0"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <title>FEEDBACK dolphin</title>
+  <circle cx="256" cy="256" r="244" fill="#176478"/>
+  <g transform="translate(27 16) scale(.9)" fill="none" stroke="#E9FAF8" stroke-width="13" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M130 331 C160 316 164 279 185 243 C204 211 230 192 257 183 C249 169 241 159 233 153 C254 150 277 160 290 177 C329 173 363 188 379 210 C386 220 399 222 415 224 C426 226 426 237 414 242 C402 247 387 246 372 245 C356 263 335 275 309 282 C293 305 275 322 249 328 C258 310 263 296 263 283 C216 284 183 305 161 334"/>
+    <path d="M130 331 C113 316 92 316 71 326 C91 335 104 343 115 359 C127 355 138 345 144 338 C154 353 170 360 188 357 C177 343 169 337 161 334"/>
+    <path d="M291 253 C314 248 339 242 358 232" stroke-width="8"/>
+    <circle cx="359" cy="217" r="4.5" fill="#E9FAF8" stroke="none"/>
+  </g>
+  <path d="M145 370 C184 385 210 385 246 370 M262 370 C294 358 320 358 354 368" fill="none" stroke="#79CFCE" stroke-width="8" stroke-linecap="round"/>
+</svg>
